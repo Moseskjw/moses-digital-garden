@@ -8,15 +8,15 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Thoughts.",
-    pageTitleSuffix: "",
+    pageTitle: "Moses",
+    pageTitleSuffix: " | Moses",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
     locale: "en-US",
-    baseUrl: "moseskjw.github.github.io/moses-digital-garden",
+    baseUrl: "moseskjw.github.io/moses-digital-garden",
     ignorePatterns: ["private", "templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {

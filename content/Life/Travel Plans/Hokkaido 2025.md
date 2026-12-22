@@ -8,6 +8,8 @@ tags:
   - itinerary
 description: Ten-day self-drive loop around Hokkaido, 1–10 October 2025
 draft: false
+aliases:
+  - /Home/Travel-Plans/Hokkaido-2025
 ---
 
 The party for the trip consisted of 2 Elderly (60+ ); 2 Adults (30+) and 1 Child (3)

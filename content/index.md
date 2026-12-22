@@ -1,19 +1,17 @@
 ---
-title: Welcome
+title: Home
+description: Moses is a digital construction worker in Singapore, sharing notes on technology, skills and everyday life.
 ---
-## Gist
-The purpose of this digital garden is to document down my thoughts/ processes/ knowledge that I have accumulated throughout different life experiences. It would be a mix of factual and subjective pieces. 
 
-I hope that the ramblings that I share here do find itself to be of value to someone out there. 
+## What I share here
 
-## Overview
-I have currently chose to divide my ramblings into 3 different sections.
-- Life
-- Work
-- Home
+A collection of notes on things I have learned and found useful.
 
-**Life** covers a broad range of topics in general ranging from random life ideologies that i subscribe to and anything under the sun.
+- **Life:** family, travel, and everyday living in Singapore.
+- **Technology:** how systems work, and the thinking behind them.
+- **Skills:** the hard and soft skills I pick up along the way.
 
-**Work** would cover the spectrum of topics ranging between soft and hard skills with the main focus on technical knowledge that I have built over the years as a corporate slave. 
+## Start here
 
-**Home** serves to be a knowledge base as a individual living in the Sunny island of Singapore, how I have navigated the challenges of living my life with my family and the learnings from that.
+- [[about|About me]]
+- [[Life/Travel Plans/Hokkaido 2025|Ten days driving around Hokkaido with a three-year-old]]
