@@ -8,8 +8,7 @@ description: Moses is a digital construction worker in Singapore, sharing notes 
 A collection of notes on things I have learned and found useful.
 
 - **Life:** family, travel, and everyday living in Singapore.
-- **Technology:** how systems work, and the thinking behind them.
-- **Skills:** the hard and soft skills I pick up along the way.
+- **Work:** hard skills, soft skills, technical knowledge, and how systems work and why.
 
 ## Start here
 
