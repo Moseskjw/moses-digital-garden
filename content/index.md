@@ -13,4 +13,5 @@ A collection of notes on things I have learned and found useful.
 ## Start here
 
 - [[about|About me]]
+- [[Life/Finance/CPF/medisave-stratagem|MediSave stratagem: why to top up your MediSave first]]
 - [[Life/Travel Plans/Hokkaido 2025|Ten days driving around Hokkaido with a three-year-old]]
